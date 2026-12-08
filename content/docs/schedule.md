@@ -38,5 +38,5 @@ You can find homework solutions on Canvas.
 | Thu, 11/26 | No Class. Happy Thanksgiving! | | |
 | Tue, 12/1 | [23: Modern Techniques – Diffusion and VLA Models](https://drive.google.com/file/d/1t3xY6prM4iyoCHXfNwNgUbaO--d5FGPR/view?usp=sharing) | [SayCan](https://say-can.github.io/), [Code as Policies (CAP)](https://code-as-policies.github.io/) [Diffusion Policy](https://diffusion-policy.cs.columbia.edu/), [OpenVLA](https://openvla.github.io/) | |
 | Thu, 12/3 | 24: Guest Roboticist: [Karl Pertsch](https://kpertsch.github.io/) | | HW4 Due (5pm) |
-| Tue, 12/8 | 25: Final Project Presentations | | |
+| Tue, 12/8 | 25: Final Project Presentations | [Best Project Voting!](https://forms.gle/fkgZktxT8wrnhcX99) | |
 | Tue, 12/15 | Final Project Due | | |
